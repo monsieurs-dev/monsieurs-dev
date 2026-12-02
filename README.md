@@ -1,4 +1,4 @@
 <!-- colophon:start · made with colophon.ayhan.fyi -->
-<picture><source media="(max-width: 600px) and (pointer: coarse)" srcset="colophon/main-phone-light.035fe41c.svg"><img src="colophon/main-desk-light.577b2194.svg" alt="monsieurs-dev. monsieurs-dev is a developer on GitHub" width="100%" align="left"></picture>
+<picture><source media="(max-width: 600px) and (pointer: coarse)" srcset="colophon/main-phone-light.fdecc2ff.svg"><img src="colophon/main-desk-light.b01afdf7.svg" alt="monsieurs-dev. monsieurs-dev is a developer on GitHub" width="100%" align="left"></picture>
 <img src="data:null;," width="100%" height="0" align="left" alt="">
 <!-- colophon:end -->
